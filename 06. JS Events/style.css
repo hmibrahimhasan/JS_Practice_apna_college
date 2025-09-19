@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
+.white {
+  background-color: #fff;
+  color: black;
+}

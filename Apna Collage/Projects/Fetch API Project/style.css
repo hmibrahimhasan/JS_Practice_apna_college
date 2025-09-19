@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #172a3a;
+}
+.container {
+  width: 400px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  color: black;
+}
+h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding-bottom: 20px;
+  text-shadow: 1px 1px 2px #172a3a;
+}
+form select,
+button,
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+}
+form input {
+  border: 1px solid darkgray;
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 6px;
+}
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.dropdown i {
+  font-size: 1.5rem;
+  margin-top: 15px;
+}
+.select-cnt img {
+  max-width: 2rem;
+}
+.select-cnt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid darkgray;
+  border-radius: 5px;
+  padding: 0.2rem 0.2rem 0.4rem 0.4rem;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+.msg {
+  font-family: fantasy;
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 1rem 0 1rem 0;
+}
+button {
+  background-color: #172a3a;
+  color: white;
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #0f1c26;
+}

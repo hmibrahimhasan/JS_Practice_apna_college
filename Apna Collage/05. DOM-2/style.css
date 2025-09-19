@@ -1,0 +1,18 @@
+body {
+  background-color: lightblue;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  box-sizing: border-box;
+  height: 100vh;
+}
+.para {
+  color: saddlebrown;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.newpara {
+  background-color: tomato;
+  color: white;
+}
